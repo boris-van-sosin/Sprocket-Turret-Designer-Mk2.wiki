@@ -1,7 +1,7 @@
 # Basic instructions:
 The turrets are constructed from elevation contours, kind of like a terrain elevation map.
-You need to construct at least 2 layers to create a turret. Each layer must contain a connected chain of curves that starts and ends at the center line (appears in red). Don't worry about symmetry. Construct only the right side of the turret (bottom half of the plane in the default view), and the app will automatically mirror it to form a complete symmetrical turret.
-
+You need to construct at least 2 layers to create a turret. Each layer must contain a connected chain of curves that starts and ends at the center line (appears in red). Don't worry about symmetry. Construct only the right side of the turret (bottom half of the plane in the default view), and the app will automatically mirror it to form a complete symmetrical turret. You also don't need to worry about the bottom or top surfaces of the turret. They are automatically generated.
+![Two layers with fully connected chains of curves](https://github.com/boris-van-sosin/Sprocket-Turret-Designer-Mk2/raw/main/Images%20for%20wiki/Two%20layers.png)
 Hint 1: when editing segments, points can snap to other points on other segments. This should help you form connected chains.
 Hint 2: after you are done with a layer, you can either create a new empty layer, or duplicate the top layer.
 
