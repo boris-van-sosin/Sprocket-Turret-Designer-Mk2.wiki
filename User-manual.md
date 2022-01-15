@@ -28,7 +28,11 @@ When free-dragging control points, they tend to snap to existing control points 
 ![Control points snap to each other](https://github.com/boris-van-sosin/Sprocket-Turret-Designer-Mk2/raw/main/Images%20for%20wiki/PointSnapping.gif)
 
 ## Circular arcs
-Circular arcs do not behave like regular curves. A circular arc is defined by three points: the start point, the center, and the end point (in that order). 
+Circular arcs do not behave like regular curves. A circular arc is defined by three points: the start point, the center, and the end point (in that order).
+
+![Creating a circular arc](https://github.com/boris-van-sosin/Sprocket-Turret-Designer-Mk2/raw/main/Images%20for%20wiki/CreateCircularArc.gif)
+
+Since the start point and the center define the circle, the end point is always constrained, so it cannot be positioned freely.
 
 # Armour
 You can set the armour values for the turret. The armour is roughly divided into sections: front, side, rear, floor and roof. You can set armour values individually for each section.
