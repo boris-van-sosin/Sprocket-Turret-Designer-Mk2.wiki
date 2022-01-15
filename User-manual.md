@@ -34,6 +34,13 @@ Circular arcs do not behave like regular curves. A circular arc is defined by th
 
 Since the start point and the center define the circle, the end point is always constrained, so it cannot be positioned freely.
 
+![Editing a circular arc. Only the start and center points can move freely. The end point is constrained to the circle.](https://github.com/boris-van-sosin/Sprocket-Turret-Designer-Mk2/raw/main/Images%20for%20wiki/EditCircularArc.gif)
+
+## Other operators
+When a curve is selected, its editing operators become available. These include move, rotate, scale, and mirror (there are also edit, which we have already covered, and delete, which is self-explanatory).
+
+![The curve editing operators](https://github.com/boris-van-sosin/Sprocket-Turret-Designer-Mk2/raw/main/Images%20for%20wiki/CurveActions.png)
+
 # Armour
 You can set the armour values for the turret. The armour is roughly divided into sections: front, side, rear, floor and roof. You can set armour values individually for each section.
 
